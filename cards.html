@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cinematic Flip Cards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      min-height: 100vh;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    a.flip-card-link {
+      text-decoration: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .flip-card {
+      background-color: transparent;
+      width: 300px;
+      height: 420px;
+      perspective: 1000px;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.8s ease;
+      transform-style: preserve-3d;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    }
+
+    .flip-card-front {
+      background-color: #111;
+      color: white;
+    }
+
+    .flip-card-front img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .flip-card-back {
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      color: white;
+      transform: rotateY(180deg);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .flip-card-back h3 {
+      font-size: 1.6rem;
+      margin-bottom: 0.8rem;
+      color: #ffdde1;
+    }
+
+    .flip-card-back p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Card 1 -->
+  <a href="https://www.amazon.com" target="_blank" rel="noopener noreferrer" class="flip-card-link">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="parrot.jpeg" alt="Cinematic Sunset" />
+        </div>
+        <div class="flip-card-back">
+          <h3>Sunset Cinema</h3>
+          <p>Golden moments captured in the fading light—poetry in motion through the lens.</p>
+        </div>
+      </div>
+    </div>
+  </a>
+
+  <!-- Card 2 -->
+  <a href="https://www.etsy.com" target="_blank" rel="noopener noreferrer" class="flip-card-link">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="trisha.jpg" alt="Behind the Scenes" />
+        </div>
+        <div class="flip-card-back">
+          <h3>Behind the Frame</h3>
+          <p>Every masterpiece is born from chaos, teamwork, and brilliant imagination behind the lens.</p>
+        </div>
+      </div>
+    </div>
+  </a>
+
+  <!-- Card 3 -->
+  <a href="https://www.ebay.com" target="_blank" rel="noopener noreferrer" class="flip-card-link">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="vijay.jpeg" alt="Old Theater" />
+        </div>
+        <div class="flip-card-back">
+          <h3>Classic Reels</h3>
+          <p>Timeless storytelling echoing through aged film rolls and dusty cinema halls.</p>
+        </div>
+      </div>
+    </div>
+  </a>
+
+</body>
+</html>
