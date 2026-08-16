@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>Namasthe</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f0f0f0;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+            }
+            .container {
+                display: flex;
+                gap: 24px;
+            }
+            .card {
+                background: white;
+                border-radius: 12px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                overflow: hidden;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+                max-width: 320px;
+                cursor: pointer;
+            }
+            .card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+            }
+            .card img {
+                display: block;
+                width: 100%;
+                height: auto;
+                border-bottom: 1px solid #ddd;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="card"><img src="pushpa.jpeg" alt="vijay"></div>
+            <div class="card"><img src="Thiruchitrambalam.jpg" alt="trisha"></div>
+            <div class="card"><img src="3.jpeg" alt="parrot"></div>
+            <div class="card"><img src="dragon.jpeg" alt="parrot"></div>
+        </div>
+    </body>
+</html>
